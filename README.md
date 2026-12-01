@@ -1,5 +1,17 @@
 ﻿<div align="center">
 
+<img src="assets/AEROGRASP-X1-Arm-Concept.webp" width="100%">
+
+**AEROGRASP X1 | Aerial Robotics Design Concept**
+
+*AI-generated concept illustration, not actual SOLIDWORKS simulation output.*
+
+</div>
+
+---
+
+<div align="center">
+
 <img src="assets/premium_20261201_221340/banner.svg" width="100%"/>
 
 <br/>
@@ -81,3 +93,4 @@ and precision grasping have not been validated.
 Engineering · Design · Innovation
 
 </div>
+
