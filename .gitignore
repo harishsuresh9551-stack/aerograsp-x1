@@ -1,0 +1,11 @@
+*.tmp
+*.bak
+~$*
+.env
+.env.*
+*.log
+*.pfx
+*.key
+node_modules/
+bin/
+obj/
