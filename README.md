@@ -11,7 +11,7 @@
 
 ---
 
-<img src="assets/showcase_20261201_221006/isometric.png" width="95%">
+<img src="assets/cover.png" width="100%">
 
 ### DESIGN | ROBOTICS | AUTOMATION
 
@@ -108,3 +108,4 @@ not been validated.
 **Designed for Engineering Exploration**
 
 </div>
+
