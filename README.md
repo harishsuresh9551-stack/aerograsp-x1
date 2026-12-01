@@ -1,111 +1,83 @@
 ﻿<div align="center">
 
-# AEROGRASP X1
+<img src="assets/premium_20261201_221340/banner.svg" width="100%"/>
 
-### Aerial Robotics - 3D Industrial Design Concept
+<br/>
 
-![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-2025-DC2626?style=for-the-badge)
-![CSharp](https://img.shields.io/badge/C%23-Automation-512BD4?style=for-the-badge)
-![PowerShell](https://img.shields.io/badge/PowerShell-CAD_API-2671BE?style=for-the-badge)
-![CAD](https://img.shields.io/badge/3D-CAD_Concept-F97316?style=for-the-badge)
+![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-2025-202938?style=flat-square)
+![Language](https://img.shields.io/badge/Language-C%23-202938?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-PowerShell-202938?style=flat-square)
+![Status](https://img.shields.io/badge/Status-CAD_Concept-007BFF?style=flat-square)
 
----
+**A study in aerial robotics visualization and automated mechanical design.**
 
-<img src="assets/cover.png" width="100%">
-
-### DESIGN | ROBOTICS | AUTOMATION
+[Overview](#overview) · [Design](#design) · [Technology](#technology) · [Development Status](#development-status)
 
 </div>
 
 ---
 
-## Project Overview
+## Overview
 
-AEROGRASP X1 explores the visual integration
-of aerial robotics and industrial robotic-arm design
-through SOLIDWORKS CAD automation.
+AEROGRASP X1 is an industrial CAD concept exploring
+the visual integration of aerial platforms and
+robotic manipulators.
 
-The project focuses on virtual mechanical
-visualization, industrial aesthetics and
-programmatic CAD generation.
+The project uses programmatic SOLIDWORKS modelling
+to explore mechanical form, assembly visualization
+and automated CAD workflows.
 
-## Design Highlights
+## Design
 
-- Quadcopter-inspired exterior concept
-- Industrial robotic-arm visualization
-- Metallic surface appearances
-- Integrated display concept
-- Native SOLIDWORKS assembly
-- Automated CAD generation using C#
-- PowerShell-based CAD automation
+<img src='assets/premium_20261201_221340/isometric.png' width='100%' alt='Actual SOLIDWORKS CAD concept'/>
 
-## Design Gallery
+<table><tr><td align='center'><img src='assets/premium_20261201_221340/front.png' width='100%'/><br/><b>Front View</b></td><td align='center'><img src='assets/premium_20261201_221340/top.png' width='100%'/><br/><b>Top View</b></td><td align='center'><img src='assets/premium_20261201_221340/right.png' width='100%'/><br/><b>Right View</b></td></tr></table>
 
-### Isometric View
+*Actual CAD previews from the project.*
 
-![AEROGRASP Isometric](assets/showcase_20261201_221006/isometric.png)
+## Core Design Features
 
-### Front View
+| Module | Description |
+|:---|:---|
+| Exterior | Quadcopter-inspired industrial form |
+| Manipulator | Articulated-arm-inspired visual design |
+| Interface | Integrated display concept |
+| Assembly | Native SOLIDWORKS visual assembly |
+| Automation | Programmatic CAD generation |
 
-![AEROGRASP Front](assets/showcase_20261201_221006/front.png)
+## Technology
 
-### Right View
+| Platform | Purpose |
+|:---|:---|
+| SOLIDWORKS 2025 | Mechanical CAD modelling |
+| C# | API integration |
+| PowerShell | Automated design workflow |
+| Git | Source version control |
+| GitHub | Engineering portfolio |
 
-![AEROGRASP Right](assets/showcase_20261201_221006/right.png)
+## Development Status
 
-### Top View
-
-![AEROGRASP Top](assets/showcase_20261201_221006/top.png)
-
-### Back View
-
-![AEROGRASP Back](assets/showcase_20261201_221006/back.png)
-
-## Technology Stack
-
-| Technology | Application |
-|---|---|
-| SOLIDWORKS 2025 | 3D CAD modelling |
-| C# | CAD automation |
-| PowerShell | Automation workflow |
-| SOLIDWORKS API | Feature and assembly generation |
-| GitHub | Version control |
-
-## Project Status
-
-| Module | Status |
-|---|---|
-| Exterior CAD concept | Developed |
-| Robotic-arm visualization | Developed |
-| Combined visual assembly | Generated |
-| CAD automation | Implemented |
-| Precision grasping | Not implemented |
-| Flight stability | Not validated |
-
-## Project Structure
-
-- parts/ - Native CAD components
-- assemblies/ - SOLIDWORKS assemblies
-- scripts/ - Automation source code
-- renders/ - CAD presentation views
-- assets/ - Project showcase
+- [x] CAD automation workflow
+- [x] Exterior design concept
+- [x] Robotic arm visualization
+- [x] Native visual assembly
+- [ ] Functional grasping validation
+- [ ] Flight performance validation
 
 ## Engineering Scope
 
-This project is a virtual CAD design concept,
-not a flight-ready or operational robotic system.
-
-Physical performance, autonomous control,
-aerial grasping and flight stability have
-not been validated.
+The current release is a non-functional virtual CAD
+concept. Flight performance, autonomous operation
+and precision grasping have not been validated.
 
 ---
 
 <div align="center">
 
-### AEROGRASP X1
+**DESIGNED & DEVELOPED BY**
 
-**Designed for Engineering Exploration**
+### HARISH SAI KRISHNAN S
+
+Engineering · Design · Innovation
 
 </div>
-

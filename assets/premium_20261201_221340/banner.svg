@@ -1,0 +1,95 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+     width="1600" height="460"
+     viewBox="0 0 1600 460">
+
+<defs>
+    <linearGradient id="background" x2="1" y2="1">
+        <stop offset="0%" stop-color="#080C13"/>
+        <stop offset="100%" stop-color="#15243A"/>
+    </linearGradient>
+
+    <pattern id="grid" width="48" height="48"
+             patternUnits="userSpaceOnUse">
+        <path d="M48 0H0V48"
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-opacity=".035"/>
+    </pattern>
+
+    <linearGradient id="accent">
+        <stop stop-color="#00B4FF"/>
+        <stop offset="100%" stop-color="#335CFF"/>
+    </linearGradient>
+</defs>
+
+<rect width="1600" height="460"
+      rx="24" fill="url(#background)"/>
+
+<rect width="1600" height="460"
+      fill="url(#grid)"/>
+
+<g fill="none" stroke="#498CFF">
+    <circle cx="1310" cy="230" r="185"
+            opacity=".15"/>
+    <circle cx="1310" cy="230" r="142"
+            opacity=".25"/>
+    <circle cx="1310" cy="230" r="90"
+            opacity=".5" stroke-width="2"/>
+    <path d="M1040 230H1580M1310 25V435"
+          opacity=".12"/>
+</g>
+
+<g transform="translate(1310 230)"
+   fill="none" stroke="#76B8FF"
+   stroke-width="5">
+
+    <path d="M-55 45L0-55L55 45M-32 8H32"/>
+    <path d="M-80-75H-55M-80-75V-50"/>
+    <path d="M80-75H55M80-75V-50"/>
+    <path d="M-80 75H-55M-80 75V50"/>
+    <path d="M80 75H55M80 75V50"/>
+</g>
+
+<rect x="75" y="75" width="70" height="5"
+      rx="2" fill="url(#accent)"/>
+
+<text x="75" y="125"
+      fill="#70B7FF"
+      font-family="Arial,sans-serif"
+      font-size="20" letter-spacing="5">
+    ENGINEERING DESIGN PROJECT
+</text>
+
+<text x="70" y="238"
+      fill="#F5F7FC"
+      font-family="Arial,sans-serif"
+      font-size="100" font-weight="bold"
+      letter-spacing="-3">
+    AEROGRASP
+</text>
+
+<text x="742" y="238"
+      fill="#42A5FF"
+      font-family="Arial,sans-serif"
+      font-size="100" font-weight="bold">
+    X1
+</text>
+
+<text x="78" y="298"
+      fill="#B6C5D9"
+      font-family="Arial,sans-serif"
+      font-size="25" letter-spacing="3">
+    AERIAL ROBOTICS DESIGN CONCEPT
+</text>
+
+<path d="M78 343H920"
+      stroke="#34455B"/>
+
+<text x="78" y="392"
+      fill="#8295B0"
+      font-family="Arial,sans-serif"
+      font-size="18" letter-spacing="2">
+    SOLIDWORKS  /  C#  /  CAD AUTOMATION
+</text>
+
+</svg>
